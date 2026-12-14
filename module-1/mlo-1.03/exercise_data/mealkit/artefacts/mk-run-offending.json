@@ -1,0 +1,7 @@
+{
+  "forecast": 40.0,
+  "model": "window-mean-forecaster",
+  "seed": 42,
+  "smoothing": 0.0,
+  "window": 2
+}

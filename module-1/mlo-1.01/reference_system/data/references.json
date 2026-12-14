@@ -1,0 +1,8 @@
+{
+  "references": [
+    {"name": "nightly_sales_extract", "kind": "reference_only", "source": "fictional retailer sales system, nightly close", "version_rule": "date of the close the extract represents"},
+    {"name": "planned_promotions", "kind": "reference_only", "source": "fictional retailer promotions calendar", "version_rule": "calendar version at decision time"},
+    {"name": "holiday_calendar", "kind": "reference_only", "source": "public holiday calendar for the fictional trading region", "version_rule": "calendar year"}
+  ],
+  "note": "No raw rows are stored in this repository. These entries name sources so a run can state exactly which inputs it used."
+}

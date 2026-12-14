@@ -1,0 +1,16 @@
+{
+  "incident_week": {
+    "artefact_hash": "8784ad34aa583c3cac5ed5bd8074759ace981ed175f6db352b43247e8511d980",
+    "model": "mealkit-demand",
+    "product_line": "spice-box range",
+    "symptom": "forecasts badly wrong for one product line in one week",
+    "version": "v4",
+    "week": "2026-W11"
+  },
+  "worked_example": {
+    "artefact_hash": "16b3cd35976f3a220d587e232ba0f23492f708edbce46c230ac9164770d453ef",
+    "model": "mealkit-demand",
+    "note": "harmless model, chain complete \u2014 the tutorial works this trace",
+    "version": "v3"
+  }
+}

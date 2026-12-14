@@ -1,0 +1,19 @@
+{
+  "content_hash": "eafafa9f3612778160343656a9e868b00dad3d53d253367ac3fb452bf0eff138",
+  "feature_version": "mk-feat-1.4",
+  "holdout_values": [
+    40,
+    41
+  ],
+  "pipeline_version": "mk-pipe-2.1",
+  "snapshot_id": "mealkit-sales-2026-w11",
+  "train_values": [
+    38,
+    39,
+    60,
+    61,
+    40,
+    41,
+    39
+  ]
+}

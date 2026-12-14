@@ -1,0 +1,6 @@
+store_id,family,date,quantity
+S1,bakery,2026-01-06,10
+S1,bakery,2026-01-06,10
+S1,dairy,2026-01-06,-4
+S1,produce,2026-01-06,15
+S9,unknown,2026-01-06,5

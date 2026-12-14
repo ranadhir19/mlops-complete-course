@@ -1,0 +1,25 @@
+{
+  "artefact_hash": "16b3cd35976f3a220d587e232ba0f23492f708edbce46c230ac9164770d453ef",
+  "artefact_path": "exercise_data/mealkit/artefacts/mk-run-good.json",
+  "experiment": "mealkit-window-study",
+  "name": "mealkit-demand",
+  "run_id": "mk-run-good",
+  "stage": "staging",
+  "stage_history": [
+    {
+      "actor": "automation",
+      "evidence": "registered from run mk-run-good",
+      "from": null,
+      "timestamp": "2026-12-14T01:55:18.958680+00:00",
+      "to": "candidate"
+    },
+    {
+      "actor": "automation",
+      "evidence": "artefact hash recorded: 16b3cd35976f3a220d587e232ba0f23492f708edbce46c230ac9164770d453ef",
+      "from": "candidate",
+      "timestamp": "2026-12-14T01:55:18.958984+00:00",
+      "to": "staging"
+    }
+  ],
+  "version": "v3"
+}

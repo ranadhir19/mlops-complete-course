@@ -1,0 +1,13 @@
+{
+  "name": "demand_input_row",
+  "description": "One input row for the fictional demand forecast, described as field names and types only.",
+  "fields": [
+    {"name": "store_id", "type": "string"},
+    {"name": "product_family", "type": "string"},
+    {"name": "week_start", "type": "date-string"},
+    {"name": "units_sold_last_week", "type": "number"},
+    {"name": "promotion_planned", "type": "boolean"},
+    {"name": "holiday_in_week", "type": "boolean"}
+  ],
+  "required": ["store_id", "product_family", "week_start"]
+}

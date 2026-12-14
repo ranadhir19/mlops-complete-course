@@ -1,0 +1,25 @@
+{
+  "artefact_hash": "8784ad34aa583c3cac5ed5bd8074759ace981ed175f6db352b43247e8511d980",
+  "artefact_path": "exercise_data/mealkit/artefacts/mk-run-offending.json",
+  "experiment": "mealkit-window-study",
+  "name": "mealkit-demand",
+  "run_id": "mk-run-offending",
+  "stage": "staging",
+  "stage_history": [
+    {
+      "actor": "automation",
+      "evidence": "registered from run mk-run-offending",
+      "from": null,
+      "timestamp": "2026-12-14T01:55:18.959114+00:00",
+      "to": "candidate"
+    },
+    {
+      "actor": "automation",
+      "evidence": "artefact hash recorded: 8784ad34aa583c3cac5ed5bd8074759ace981ed175f6db352b43247e8511d980",
+      "from": "candidate",
+      "timestamp": "2026-12-14T01:55:18.959264+00:00",
+      "to": "staging"
+    }
+  ],
+  "version": "v4"
+}

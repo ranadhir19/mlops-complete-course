@@ -1,0 +1,10 @@
+{
+  "reference_system": "demand-forecasting service for a fictional retailer",
+  "freshness": {"max_data_age": "previous night close", "fresher_data_required": false},
+  "run_schedule": {"cadence": "weekly", "decision_day": "fixed weekly ordering morning", "shape": "batch"},
+  "latency": {"run_completion_budget_minutes": 30, "per_request_latency_required": false},
+  "throughput": {"stores": 300, "product_families": 36, "forecasts_per_run_approx": 10800},
+  "cost": {"weekly_run_ceiling_note": "teaching ceiling: the weekly run, training included, must cost less than the waste it removes"},
+  "availability": {"fallback": "previous_week_forecast_plus_human_judgement", "fallback_flagged_in_output": true},
+  "serving": {"shape": "batch", "flip_condition": "Reopen if ordering moves to daily decisions, or a second product needs forecasts on demand during the day."}
+}

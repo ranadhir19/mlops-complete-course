@@ -1,0 +1,2104 @@
+{
+ "rows": [
+  {
+   "family": "fresh",
+   "week": 18,
+   "is_promo": 0,
+   "basket_size": 17.35,
+   "units_sold": 47.15
+  },
+  {
+   "family": "fresh",
+   "week": 41,
+   "is_promo": 0,
+   "basket_size": 30.64,
+   "units_sold": 48.62
+  },
+  {
+   "family": "fresh",
+   "week": 10,
+   "is_promo": 0,
+   "basket_size": 22.89,
+   "units_sold": 50.5
+  },
+  {
+   "family": "household",
+   "week": 48,
+   "is_promo": 0,
+   "basket_size": 11.91,
+   "units_sold": 20.16
+  },
+  {
+   "family": "dry",
+   "week": 39,
+   "is_promo": 0,
+   "basket_size": 19.52,
+   "units_sold": 32.93
+  },
+  {
+   "family": "dry",
+   "week": 30,
+   "is_promo": 0,
+   "basket_size": 30.66,
+   "units_sold": 29.63
+  },
+  {
+   "family": "household",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 29.65,
+   "units_sold": 17.93
+  },
+  {
+   "family": "household",
+   "week": 35,
+   "is_promo": 0,
+   "basket_size": 21.4,
+   "units_sold": 22.11
+  },
+  {
+   "family": "household",
+   "week": 44,
+   "is_promo": 0,
+   "basket_size": 26.4,
+   "units_sold": 22.41
+  },
+  {
+   "family": "household",
+   "week": 26,
+   "is_promo": 0,
+   "basket_size": 34.41,
+   "units_sold": 20.98
+  },
+  {
+   "family": "household",
+   "week": 3,
+   "is_promo": 0,
+   "basket_size": 32.89,
+   "units_sold": 18.62
+  },
+  {
+   "family": "household",
+   "week": 2,
+   "is_promo": 0,
+   "basket_size": 11.38,
+   "units_sold": 21.16
+  },
+  {
+   "family": "dry",
+   "week": 39,
+   "is_promo": 0,
+   "basket_size": 31.04,
+   "units_sold": 29.04
+  },
+  {
+   "family": "dry",
+   "week": 47,
+   "is_promo": 0,
+   "basket_size": 36.76,
+   "units_sold": 29.66
+  },
+  {
+   "family": "fresh",
+   "week": 26,
+   "is_promo": 0,
+   "basket_size": 13.93,
+   "units_sold": 48.43
+  },
+  {
+   "family": "dry",
+   "week": 11,
+   "is_promo": 0,
+   "basket_size": 35.22,
+   "units_sold": 29.43
+  },
+  {
+   "family": "fresh",
+   "week": 5,
+   "is_promo": 0,
+   "basket_size": 20.14,
+   "units_sold": 48.49
+  },
+  {
+   "family": "fresh",
+   "week": 17,
+   "is_promo": 0,
+   "basket_size": 11.15,
+   "units_sold": 48.07
+  },
+  {
+   "family": "fresh",
+   "week": 18,
+   "is_promo": 0,
+   "basket_size": 14.78,
+   "units_sold": 51.86
+  },
+  {
+   "family": "dry",
+   "week": 39,
+   "is_promo": 0,
+   "basket_size": 38.91,
+   "units_sold": 28.01
+  },
+  {
+   "family": "dry",
+   "week": 19,
+   "is_promo": 1,
+   "basket_size": 30.92,
+   "units_sold": 37.33
+  },
+  {
+   "family": "dry",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 13.62,
+   "units_sold": 28.84
+  },
+  {
+   "family": "dry",
+   "week": 25,
+   "is_promo": 0,
+   "basket_size": 36.99,
+   "units_sold": 30.07
+  },
+  {
+   "family": "dry",
+   "week": 13,
+   "is_promo": 0,
+   "basket_size": 12.57,
+   "units_sold": 27.06
+  },
+  {
+   "family": "fresh",
+   "week": 7,
+   "is_promo": 0,
+   "basket_size": 36.12,
+   "units_sold": 50.05
+  },
+  {
+   "family": "fresh",
+   "week": 37,
+   "is_promo": 1,
+   "basket_size": 39.88,
+   "units_sold": 60.73
+  },
+  {
+   "family": "household",
+   "week": 14,
+   "is_promo": 1,
+   "basket_size": 27.59,
+   "units_sold": 31.59
+  },
+  {
+   "family": "household",
+   "week": 34,
+   "is_promo": 0,
+   "basket_size": 18.85,
+   "units_sold": 22.97
+  },
+  {
+   "family": "dry",
+   "week": 49,
+   "is_promo": 0,
+   "basket_size": 16.23,
+   "units_sold": 27.6
+  },
+  {
+   "family": "dry",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 15.28,
+   "units_sold": 31.67
+  },
+  {
+   "family": "household",
+   "week": 2,
+   "is_promo": 0,
+   "basket_size": 39.99,
+   "units_sold": 20.45
+  },
+  {
+   "family": "household",
+   "week": 52,
+   "is_promo": 1,
+   "basket_size": 17.18,
+   "units_sold": 30.78
+  },
+  {
+   "family": "dry",
+   "week": 29,
+   "is_promo": 0,
+   "basket_size": 33.79,
+   "units_sold": 31.27
+  },
+  {
+   "family": "household",
+   "week": 50,
+   "is_promo": 0,
+   "basket_size": 14.43,
+   "units_sold": 18.4
+  },
+  {
+   "family": "fresh",
+   "week": 47,
+   "is_promo": 0,
+   "basket_size": 17.34,
+   "units_sold": 48.03
+  },
+  {
+   "family": "household",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 13.5,
+   "units_sold": 18.81
+  },
+  {
+   "family": "household",
+   "week": 29,
+   "is_promo": 0,
+   "basket_size": 12.99,
+   "units_sold": 17.6
+  },
+  {
+   "family": "household",
+   "week": 42,
+   "is_promo": 0,
+   "basket_size": 39.42,
+   "units_sold": 21.75
+  },
+  {
+   "family": "household",
+   "week": 38,
+   "is_promo": 0,
+   "basket_size": 13.27,
+   "units_sold": 19.17
+  },
+  {
+   "family": "household",
+   "week": 39,
+   "is_promo": 1,
+   "basket_size": 14.45,
+   "units_sold": 27.48
+  },
+  {
+   "family": "fresh",
+   "week": 10,
+   "is_promo": 0,
+   "basket_size": 16.46,
+   "units_sold": 49.04
+  },
+  {
+   "family": "household",
+   "week": 32,
+   "is_promo": 1,
+   "basket_size": 34.99,
+   "units_sold": 30.64
+  },
+  {
+   "family": "fresh",
+   "week": 36,
+   "is_promo": 1,
+   "basket_size": 15.97,
+   "units_sold": 60.61
+  },
+  {
+   "family": "fresh",
+   "week": 46,
+   "is_promo": 1,
+   "basket_size": 19.08,
+   "units_sold": 62.0
+  },
+  {
+   "family": "dry",
+   "week": 32,
+   "is_promo": 0,
+   "basket_size": 16.36,
+   "units_sold": 28.95
+  },
+  {
+   "family": "household",
+   "week": 21,
+   "is_promo": 0,
+   "basket_size": 17.57,
+   "units_sold": 19.73
+  },
+  {
+   "family": "fresh",
+   "week": 4,
+   "is_promo": 1,
+   "basket_size": 32.44,
+   "units_sold": 61.41
+  },
+  {
+   "family": "dry",
+   "week": 20,
+   "is_promo": 0,
+   "basket_size": 32.6,
+   "units_sold": 32.66
+  },
+  {
+   "family": "household",
+   "week": 51,
+   "is_promo": 0,
+   "basket_size": 31.05,
+   "units_sold": 19.58
+  },
+  {
+   "family": "household",
+   "week": 31,
+   "is_promo": 0,
+   "basket_size": 35.42,
+   "units_sold": 17.36
+  },
+  {
+   "family": "dry",
+   "week": 9,
+   "is_promo": 0,
+   "basket_size": 34.04,
+   "units_sold": 27.73
+  },
+  {
+   "family": "fresh",
+   "week": 16,
+   "is_promo": 0,
+   "basket_size": 15.75,
+   "units_sold": 52.17
+  },
+  {
+   "family": "dry",
+   "week": 10,
+   "is_promo": 0,
+   "basket_size": 12.14,
+   "units_sold": 32.45
+  },
+  {
+   "family": "fresh",
+   "week": 2,
+   "is_promo": 1,
+   "basket_size": 12.81,
+   "units_sold": 59.53
+  },
+  {
+   "family": "household",
+   "week": 51,
+   "is_promo": 0,
+   "basket_size": 26.94,
+   "units_sold": 22.93
+  },
+  {
+   "family": "fresh",
+   "week": 4,
+   "is_promo": 0,
+   "basket_size": 22.08,
+   "units_sold": 50.88
+  },
+  {
+   "family": "dry",
+   "week": 6,
+   "is_promo": 0,
+   "basket_size": 18.51,
+   "units_sold": 28.02
+  },
+  {
+   "family": "fresh",
+   "week": 49,
+   "is_promo": 0,
+   "basket_size": 25.98,
+   "units_sold": 47.42
+  },
+  {
+   "family": "dry",
+   "week": 20,
+   "is_promo": 1,
+   "basket_size": 27.27,
+   "units_sold": 37.15
+  },
+  {
+   "family": "dry",
+   "week": 4,
+   "is_promo": 0,
+   "basket_size": 26.72,
+   "units_sold": 30.11
+  },
+  {
+   "family": "household",
+   "week": 33,
+   "is_promo": 0,
+   "basket_size": 38.96,
+   "units_sold": 17.22
+  },
+  {
+   "family": "dry",
+   "week": 40,
+   "is_promo": 0,
+   "basket_size": 11.81,
+   "units_sold": 28.83
+  },
+  {
+   "family": "fresh",
+   "week": 17,
+   "is_promo": 1,
+   "basket_size": 13.97,
+   "units_sold": 58.28
+  },
+  {
+   "family": "dry",
+   "week": 20,
+   "is_promo": 0,
+   "basket_size": 35.8,
+   "units_sold": 32.45
+  },
+  {
+   "family": "dry",
+   "week": 29,
+   "is_promo": 0,
+   "basket_size": 17.32,
+   "units_sold": 27.52
+  },
+  {
+   "family": "household",
+   "week": 46,
+   "is_promo": 0,
+   "basket_size": 36.18,
+   "units_sold": 21.56
+  },
+  {
+   "family": "household",
+   "week": 8,
+   "is_promo": 0,
+   "basket_size": 29.83,
+   "units_sold": 21.79
+  },
+  {
+   "family": "fresh",
+   "week": 7,
+   "is_promo": 0,
+   "basket_size": 32.27,
+   "units_sold": 48.59
+  },
+  {
+   "family": "dry",
+   "week": 32,
+   "is_promo": 1,
+   "basket_size": 13.17,
+   "units_sold": 39.52
+  },
+  {
+   "family": "dry",
+   "week": 12,
+   "is_promo": 0,
+   "basket_size": 11.51,
+   "units_sold": 32.2
+  },
+  {
+   "family": "fresh",
+   "week": 5,
+   "is_promo": 1,
+   "basket_size": 39.01,
+   "units_sold": 58.97
+  },
+  {
+   "family": "household",
+   "week": 18,
+   "is_promo": 0,
+   "basket_size": 10.98,
+   "units_sold": 20.69
+  },
+  {
+   "family": "dry",
+   "week": 49,
+   "is_promo": 0,
+   "basket_size": 35.81,
+   "units_sold": 27.03
+  },
+  {
+   "family": "fresh",
+   "week": 44,
+   "is_promo": 1,
+   "basket_size": 35.85,
+   "units_sold": 60.57
+  },
+  {
+   "family": "fresh",
+   "week": 16,
+   "is_promo": 0,
+   "basket_size": 18.35,
+   "units_sold": 47.43
+  },
+  {
+   "family": "household",
+   "week": 19,
+   "is_promo": 0,
+   "basket_size": 39.78,
+   "units_sold": 19.15
+  },
+  {
+   "family": "fresh",
+   "week": 43,
+   "is_promo": 0,
+   "basket_size": 13.11,
+   "units_sold": 48.8
+  },
+  {
+   "family": "dry",
+   "week": 35,
+   "is_promo": 1,
+   "basket_size": 13.8,
+   "units_sold": 37.08
+  },
+  {
+   "family": "fresh",
+   "week": 36,
+   "is_promo": 1,
+   "basket_size": 14.95,
+   "units_sold": 60.96
+  },
+  {
+   "family": "household",
+   "week": 30,
+   "is_promo": 0,
+   "basket_size": 35.36,
+   "units_sold": 21.14
+  },
+  {
+   "family": "fresh",
+   "week": 19,
+   "is_promo": 0,
+   "basket_size": 16.53,
+   "units_sold": 47.93
+  },
+  {
+   "family": "fresh",
+   "week": 52,
+   "is_promo": 0,
+   "basket_size": 11.3,
+   "units_sold": 50.62
+  },
+  {
+   "family": "dry",
+   "week": 10,
+   "is_promo": 1,
+   "basket_size": 31.19,
+   "units_sold": 39.3
+  },
+  {
+   "family": "household",
+   "week": 51,
+   "is_promo": 0,
+   "basket_size": 35.63,
+   "units_sold": 18.66
+  },
+  {
+   "family": "household",
+   "week": 8,
+   "is_promo": 1,
+   "basket_size": 23.84,
+   "units_sold": 32.05
+  },
+  {
+   "family": "dry",
+   "week": 49,
+   "is_promo": 0,
+   "basket_size": 27.27,
+   "units_sold": 31.17
+  },
+  {
+   "family": "fresh",
+   "week": 29,
+   "is_promo": 0,
+   "basket_size": 36.99,
+   "units_sold": 50.9
+  },
+  {
+   "family": "household",
+   "week": 10,
+   "is_promo": 0,
+   "basket_size": 39.63,
+   "units_sold": 17.02
+  },
+  {
+   "family": "household",
+   "week": 48,
+   "is_promo": 0,
+   "basket_size": 12.71,
+   "units_sold": 22.98
+  },
+  {
+   "family": "household",
+   "week": 41,
+   "is_promo": 1,
+   "basket_size": 34.43,
+   "units_sold": 30.51
+  },
+  {
+   "family": "household",
+   "week": 45,
+   "is_promo": 0,
+   "basket_size": 17.16,
+   "units_sold": 22.22
+  },
+  {
+   "family": "household",
+   "week": 52,
+   "is_promo": 0,
+   "basket_size": 21.44,
+   "units_sold": 21.23
+  },
+  {
+   "family": "fresh",
+   "week": 1,
+   "is_promo": 0,
+   "basket_size": 39.56,
+   "units_sold": 47.99
+  },
+  {
+   "family": "household",
+   "week": 48,
+   "is_promo": 1,
+   "basket_size": 22.47,
+   "units_sold": 28.77
+  },
+  {
+   "family": "dry",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 38.86,
+   "units_sold": 27.16
+  },
+  {
+   "family": "fresh",
+   "week": 51,
+   "is_promo": 0,
+   "basket_size": 26.67,
+   "units_sold": 51.38
+  },
+  {
+   "family": "fresh",
+   "week": 33,
+   "is_promo": 0,
+   "basket_size": 12.4,
+   "units_sold": 47.34
+  },
+  {
+   "family": "dry",
+   "week": 37,
+   "is_promo": 1,
+   "basket_size": 38.47,
+   "units_sold": 37.9
+  },
+  {
+   "family": "dry",
+   "week": 33,
+   "is_promo": 1,
+   "basket_size": 19.28,
+   "units_sold": 42.4
+  },
+  {
+   "family": "dry",
+   "week": 50,
+   "is_promo": 0,
+   "basket_size": 25.64,
+   "units_sold": 28.66
+  },
+  {
+   "family": "household",
+   "week": 16,
+   "is_promo": 0,
+   "basket_size": 28.93,
+   "units_sold": 20.7
+  },
+  {
+   "family": "household",
+   "week": 5,
+   "is_promo": 0,
+   "basket_size": 14.22,
+   "units_sold": 17.69
+  },
+  {
+   "family": "dry",
+   "week": 49,
+   "is_promo": 0,
+   "basket_size": 17.21,
+   "units_sold": 29.93
+  },
+  {
+   "family": "dry",
+   "week": 3,
+   "is_promo": 0,
+   "basket_size": 20.42,
+   "units_sold": 30.4
+  },
+  {
+   "family": "dry",
+   "week": 32,
+   "is_promo": 1,
+   "basket_size": 13.08,
+   "units_sold": 42.21
+  },
+  {
+   "family": "dry",
+   "week": 2,
+   "is_promo": 0,
+   "basket_size": 12.52,
+   "units_sold": 30.39
+  },
+  {
+   "family": "fresh",
+   "week": 39,
+   "is_promo": 1,
+   "basket_size": 11.91,
+   "units_sold": 61.08
+  },
+  {
+   "family": "fresh",
+   "week": 39,
+   "is_promo": 0,
+   "basket_size": 15.97,
+   "units_sold": 50.83
+  },
+  {
+   "family": "household",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 22.41,
+   "units_sold": 19.58
+  },
+  {
+   "family": "household",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 35.04,
+   "units_sold": 21.23
+  },
+  {
+   "family": "household",
+   "week": 18,
+   "is_promo": 0,
+   "basket_size": 26.48,
+   "units_sold": 17.31
+  },
+  {
+   "family": "household",
+   "week": 46,
+   "is_promo": 0,
+   "basket_size": 37.29,
+   "units_sold": 17.65
+  },
+  {
+   "family": "household",
+   "week": 35,
+   "is_promo": 0,
+   "basket_size": 13.71,
+   "units_sold": 17.08
+  },
+  {
+   "family": "fresh",
+   "week": 1,
+   "is_promo": 0,
+   "basket_size": 13.36,
+   "units_sold": 49.57
+  },
+  {
+   "family": "dry",
+   "week": 21,
+   "is_promo": 0,
+   "basket_size": 29.9,
+   "units_sold": 28.98
+  },
+  {
+   "family": "fresh",
+   "week": 30,
+   "is_promo": 1,
+   "basket_size": 20.49,
+   "units_sold": 61.9
+  },
+  {
+   "family": "dry",
+   "week": 21,
+   "is_promo": 0,
+   "basket_size": 20.13,
+   "units_sold": 28.27
+  },
+  {
+   "family": "household",
+   "week": 44,
+   "is_promo": 1,
+   "basket_size": 33.78,
+   "units_sold": 29.47
+  },
+  {
+   "family": "fresh",
+   "week": 51,
+   "is_promo": 0,
+   "basket_size": 19.41,
+   "units_sold": 49.07
+  },
+  {
+   "family": "household",
+   "week": 41,
+   "is_promo": 0,
+   "basket_size": 34.72,
+   "units_sold": 20.89
+  },
+  {
+   "family": "fresh",
+   "week": 8,
+   "is_promo": 1,
+   "basket_size": 14.59,
+   "units_sold": 57.28
+  },
+  {
+   "family": "dry",
+   "week": 17,
+   "is_promo": 0,
+   "basket_size": 32.55,
+   "units_sold": 29.85
+  },
+  {
+   "family": "fresh",
+   "week": 17,
+   "is_promo": 0,
+   "basket_size": 16.13,
+   "units_sold": 48.9
+  },
+  {
+   "family": "household",
+   "week": 16,
+   "is_promo": 0,
+   "basket_size": 35.66,
+   "units_sold": 19.66
+  },
+  {
+   "family": "fresh",
+   "week": 11,
+   "is_promo": 1,
+   "basket_size": 32.24,
+   "units_sold": 62.88
+  },
+  {
+   "family": "dry",
+   "week": 19,
+   "is_promo": 0,
+   "basket_size": 16.82,
+   "units_sold": 32.0
+  },
+  {
+   "family": "fresh",
+   "week": 25,
+   "is_promo": 0,
+   "basket_size": 12.36,
+   "units_sold": 47.75
+  },
+  {
+   "family": "household",
+   "week": 17,
+   "is_promo": 0,
+   "basket_size": 37.42,
+   "units_sold": 21.98
+  },
+  {
+   "family": "fresh",
+   "week": 51,
+   "is_promo": 1,
+   "basket_size": 39.17,
+   "units_sold": 59.19
+  },
+  {
+   "family": "household",
+   "week": 29,
+   "is_promo": 0,
+   "basket_size": 26.16,
+   "units_sold": 22.19
+  },
+  {
+   "family": "household",
+   "week": 31,
+   "is_promo": 1,
+   "basket_size": 13.2,
+   "units_sold": 29.31
+  },
+  {
+   "family": "household",
+   "week": 35,
+   "is_promo": 0,
+   "basket_size": 21.32,
+   "units_sold": 20.31
+  },
+  {
+   "family": "household",
+   "week": 25,
+   "is_promo": 1,
+   "basket_size": 23.61,
+   "units_sold": 30.23
+  },
+  {
+   "family": "household",
+   "week": 35,
+   "is_promo": 1,
+   "basket_size": 37.05,
+   "units_sold": 31.11
+  },
+  {
+   "family": "household",
+   "week": 24,
+   "is_promo": 0,
+   "basket_size": 22.92,
+   "units_sold": 18.76
+  },
+  {
+   "family": "dry",
+   "week": 35,
+   "is_promo": 0,
+   "basket_size": 10.81,
+   "units_sold": 32.88
+  },
+  {
+   "family": "household",
+   "week": 18,
+   "is_promo": 0,
+   "basket_size": 15.69,
+   "units_sold": 17.36
+  },
+  {
+   "family": "fresh",
+   "week": 44,
+   "is_promo": 0,
+   "basket_size": 31.62,
+   "units_sold": 52.65
+  },
+  {
+   "family": "dry",
+   "week": 30,
+   "is_promo": 0,
+   "basket_size": 31.22,
+   "units_sold": 30.81
+  },
+  {
+   "family": "fresh",
+   "week": 38,
+   "is_promo": 0,
+   "basket_size": 22.85,
+   "units_sold": 48.58
+  },
+  {
+   "family": "fresh",
+   "week": 3,
+   "is_promo": 0,
+   "basket_size": 35.76,
+   "units_sold": 49.3
+  },
+  {
+   "family": "household",
+   "week": 50,
+   "is_promo": 0,
+   "basket_size": 26.54,
+   "units_sold": 20.91
+  },
+  {
+   "family": "household",
+   "week": 51,
+   "is_promo": 1,
+   "basket_size": 33.65,
+   "units_sold": 27.09
+  },
+  {
+   "family": "household",
+   "week": 26,
+   "is_promo": 0,
+   "basket_size": 29.5,
+   "units_sold": 20.74
+  },
+  {
+   "family": "fresh",
+   "week": 49,
+   "is_promo": 0,
+   "basket_size": 34.17,
+   "units_sold": 52.22
+  },
+  {
+   "family": "dry",
+   "week": 11,
+   "is_promo": 0,
+   "basket_size": 38.94,
+   "units_sold": 31.67
+  },
+  {
+   "family": "dry",
+   "week": 33,
+   "is_promo": 0,
+   "basket_size": 26.2,
+   "units_sold": 32.66
+  },
+  {
+   "family": "dry",
+   "week": 34,
+   "is_promo": 0,
+   "basket_size": 27.9,
+   "units_sold": 32.86
+  },
+  {
+   "family": "household",
+   "week": 29,
+   "is_promo": 1,
+   "basket_size": 37.48,
+   "units_sold": 30.11
+  },
+  {
+   "family": "dry",
+   "week": 28,
+   "is_promo": 0,
+   "basket_size": 12.1,
+   "units_sold": 28.18
+  },
+  {
+   "family": "dry",
+   "week": 9,
+   "is_promo": 1,
+   "basket_size": 24.21,
+   "units_sold": 37.91
+  },
+  {
+   "family": "dry",
+   "week": 14,
+   "is_promo": 0,
+   "basket_size": 22.9,
+   "units_sold": 28.82
+  },
+  {
+   "family": "household",
+   "week": 35,
+   "is_promo": 0,
+   "basket_size": 22.57,
+   "units_sold": 21.46
+  },
+  {
+   "family": "fresh",
+   "week": 1,
+   "is_promo": 0,
+   "basket_size": 20.01,
+   "units_sold": 48.66
+  },
+  {
+   "family": "fresh",
+   "week": 37,
+   "is_promo": 1,
+   "basket_size": 36.29,
+   "units_sold": 62.48
+  },
+  {
+   "family": "dry",
+   "week": 26,
+   "is_promo": 0,
+   "basket_size": 17.32,
+   "units_sold": 29.3
+  },
+  {
+   "family": "fresh",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 23.48,
+   "units_sold": 50.27
+  },
+  {
+   "family": "dry",
+   "week": 51,
+   "is_promo": 0,
+   "basket_size": 37.04,
+   "units_sold": 30.07
+  },
+  {
+   "family": "fresh",
+   "week": 24,
+   "is_promo": 0,
+   "basket_size": 27.32,
+   "units_sold": 50.77
+  },
+  {
+   "family": "dry",
+   "week": 36,
+   "is_promo": 1,
+   "basket_size": 32.93,
+   "units_sold": 38.49
+  },
+  {
+   "family": "fresh",
+   "week": 21,
+   "is_promo": 1,
+   "basket_size": 22.03,
+   "units_sold": 57.19
+  },
+  {
+   "family": "fresh",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 34.07,
+   "units_sold": 48.99
+  },
+  {
+   "family": "dry",
+   "week": 35,
+   "is_promo": 1,
+   "basket_size": 11.56,
+   "units_sold": 37.12
+  },
+  {
+   "family": "dry",
+   "week": 35,
+   "is_promo": 1,
+   "basket_size": 12.42,
+   "units_sold": 39.02
+  },
+  {
+   "family": "household",
+   "week": 19,
+   "is_promo": 0,
+   "basket_size": 32.4,
+   "units_sold": 22.8
+  },
+  {
+   "family": "household",
+   "week": 42,
+   "is_promo": 0,
+   "basket_size": 11.18,
+   "units_sold": 22.42
+  },
+  {
+   "family": "fresh",
+   "week": 2,
+   "is_promo": 0,
+   "basket_size": 13.46,
+   "units_sold": 48.99
+  },
+  {
+   "family": "fresh",
+   "week": 50,
+   "is_promo": 0,
+   "basket_size": 37.67,
+   "units_sold": 47.97
+  },
+  {
+   "family": "fresh",
+   "week": 5,
+   "is_promo": 0,
+   "basket_size": 37.16,
+   "units_sold": 47.35
+  },
+  {
+   "family": "household",
+   "week": 50,
+   "is_promo": 1,
+   "basket_size": 32.34,
+   "units_sold": 32.19
+  },
+  {
+   "family": "dry",
+   "week": 5,
+   "is_promo": 0,
+   "basket_size": 31.41,
+   "units_sold": 28.65
+  },
+  {
+   "family": "household",
+   "week": 32,
+   "is_promo": 1,
+   "basket_size": 13.48,
+   "units_sold": 27.22
+  },
+  {
+   "family": "household",
+   "week": 2,
+   "is_promo": 1,
+   "basket_size": 11.52,
+   "units_sold": 30.84
+  },
+  {
+   "family": "household",
+   "week": 43,
+   "is_promo": 0,
+   "basket_size": 10.28,
+   "units_sold": 19.76
+  },
+  {
+   "family": "fresh",
+   "week": 34,
+   "is_promo": 0,
+   "basket_size": 10.23,
+   "units_sold": 51.84
+  },
+  {
+   "family": "fresh",
+   "week": 37,
+   "is_promo": 0,
+   "basket_size": 17.39,
+   "units_sold": 52.65
+  },
+  {
+   "family": "fresh",
+   "week": 52,
+   "is_promo": 0,
+   "basket_size": 19.23,
+   "units_sold": 52.27
+  },
+  {
+   "family": "fresh",
+   "week": 42,
+   "is_promo": 0,
+   "basket_size": 39.98,
+   "units_sold": 47.59
+  },
+  {
+   "family": "fresh",
+   "week": 14,
+   "is_promo": 1,
+   "basket_size": 31.53,
+   "units_sold": 58.69
+  },
+  {
+   "family": "fresh",
+   "week": 12,
+   "is_promo": 0,
+   "basket_size": 18.36,
+   "units_sold": 47.84
+  },
+  {
+   "family": "household",
+   "week": 17,
+   "is_promo": 0,
+   "basket_size": 27.54,
+   "units_sold": 21.49
+  },
+  {
+   "family": "household",
+   "week": 44,
+   "is_promo": 0,
+   "basket_size": 35.15,
+   "units_sold": 21.6
+  },
+  {
+   "family": "dry",
+   "week": 39,
+   "is_promo": 0,
+   "basket_size": 34.17,
+   "units_sold": 32.1
+  },
+  {
+   "family": "dry",
+   "week": 28,
+   "is_promo": 1,
+   "basket_size": 10.05,
+   "units_sold": 37.27
+  },
+  {
+   "family": "fresh",
+   "week": 14,
+   "is_promo": 1,
+   "basket_size": 35.94,
+   "units_sold": 59.91
+  },
+  {
+   "family": "fresh",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 33.19,
+   "units_sold": 47.27
+  },
+  {
+   "family": "household",
+   "week": 3,
+   "is_promo": 0,
+   "basket_size": 31.82,
+   "units_sold": 22.67
+  },
+  {
+   "family": "dry",
+   "week": 22,
+   "is_promo": 0,
+   "basket_size": 20.55,
+   "units_sold": 31.48
+  },
+  {
+   "family": "dry",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 26.15,
+   "units_sold": 32.72
+  },
+  {
+   "family": "household",
+   "week": 22,
+   "is_promo": 0,
+   "basket_size": 22.35,
+   "units_sold": 22.15
+  },
+  {
+   "family": "dry",
+   "week": 46,
+   "is_promo": 0,
+   "basket_size": 15.95,
+   "units_sold": 29.25
+  },
+  {
+   "family": "dry",
+   "week": 41,
+   "is_promo": 0,
+   "basket_size": 27.69,
+   "units_sold": 31.73
+  },
+  {
+   "family": "dry",
+   "week": 48,
+   "is_promo": 0,
+   "basket_size": 24.53,
+   "units_sold": 28.15
+  },
+  {
+   "family": "fresh",
+   "week": 16,
+   "is_promo": 0,
+   "basket_size": 21.09,
+   "units_sold": 47.41
+  },
+  {
+   "family": "fresh",
+   "week": 18,
+   "is_promo": 0,
+   "basket_size": 33.06,
+   "units_sold": 50.22
+  },
+  {
+   "family": "dry",
+   "week": 30,
+   "is_promo": 0,
+   "basket_size": 23.25,
+   "units_sold": 30.93
+  },
+  {
+   "family": "fresh",
+   "week": 16,
+   "is_promo": 0,
+   "basket_size": 35.94,
+   "units_sold": 52.55
+  },
+  {
+   "family": "fresh",
+   "week": 11,
+   "is_promo": 0,
+   "basket_size": 23.61,
+   "units_sold": 48.76
+  },
+  {
+   "family": "dry",
+   "week": 25,
+   "is_promo": 1,
+   "basket_size": 37.15,
+   "units_sold": 42.0
+  },
+  {
+   "family": "household",
+   "week": 36,
+   "is_promo": 1,
+   "basket_size": 22.24,
+   "units_sold": 30.31
+  },
+  {
+   "family": "household",
+   "week": 10,
+   "is_promo": 0,
+   "basket_size": 22.3,
+   "units_sold": 17.09
+  },
+  {
+   "family": "household",
+   "week": 30,
+   "is_promo": 1,
+   "basket_size": 22.4,
+   "units_sold": 32.22
+  },
+  {
+   "family": "dry",
+   "week": 19,
+   "is_promo": 0,
+   "basket_size": 26.63,
+   "units_sold": 29.41
+  },
+  {
+   "family": "household",
+   "week": 33,
+   "is_promo": 1,
+   "basket_size": 34.75,
+   "units_sold": 31.64
+  },
+  {
+   "family": "dry",
+   "week": 33,
+   "is_promo": 0,
+   "basket_size": 29.43,
+   "units_sold": 29.22
+  },
+  {
+   "family": "dry",
+   "week": 29,
+   "is_promo": 0,
+   "basket_size": 36.92,
+   "units_sold": 32.44
+  },
+  {
+   "family": "household",
+   "week": 36,
+   "is_promo": 0,
+   "basket_size": 19.84,
+   "units_sold": 20.72
+  },
+  {
+   "family": "dry",
+   "week": 36,
+   "is_promo": 0,
+   "basket_size": 25.93,
+   "units_sold": 29.21
+  },
+  {
+   "family": "dry",
+   "week": 6,
+   "is_promo": 0,
+   "basket_size": 34.55,
+   "units_sold": 30.72
+  },
+  {
+   "family": "household",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 28.21,
+   "units_sold": 21.65
+  },
+  {
+   "family": "fresh",
+   "week": 26,
+   "is_promo": 0,
+   "basket_size": 36.54,
+   "units_sold": 50.93
+  },
+  {
+   "family": "dry",
+   "week": 35,
+   "is_promo": 1,
+   "basket_size": 38.53,
+   "units_sold": 37.72
+  },
+  {
+   "family": "fresh",
+   "week": 7,
+   "is_promo": 0,
+   "basket_size": 21.4,
+   "units_sold": 52.13
+  },
+  {
+   "family": "dry",
+   "week": 42,
+   "is_promo": 0,
+   "basket_size": 18.1,
+   "units_sold": 31.4
+  },
+  {
+   "family": "dry",
+   "week": 8,
+   "is_promo": 0,
+   "basket_size": 26.34,
+   "units_sold": 28.19
+  },
+  {
+   "family": "household",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 11.31,
+   "units_sold": 22.14
+  },
+  {
+   "family": "fresh",
+   "week": 14,
+   "is_promo": 0,
+   "basket_size": 37.87,
+   "units_sold": 50.64
+  },
+  {
+   "family": "household",
+   "week": 24,
+   "is_promo": 0,
+   "basket_size": 31.97,
+   "units_sold": 17.2
+  },
+  {
+   "family": "fresh",
+   "week": 9,
+   "is_promo": 0,
+   "basket_size": 17.4,
+   "units_sold": 47.86
+  },
+  {
+   "family": "dry",
+   "week": 16,
+   "is_promo": 0,
+   "basket_size": 13.06,
+   "units_sold": 31.98
+  },
+  {
+   "family": "dry",
+   "week": 16,
+   "is_promo": 0,
+   "basket_size": 15.98,
+   "units_sold": 31.53
+  },
+  {
+   "family": "dry",
+   "week": 28,
+   "is_promo": 0,
+   "basket_size": 32.04,
+   "units_sold": 30.59
+  },
+  {
+   "family": "fresh",
+   "week": 10,
+   "is_promo": 0,
+   "basket_size": 26.37,
+   "units_sold": 51.15
+  },
+  {
+   "family": "dry",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 33.27,
+   "units_sold": 31.74
+  },
+  {
+   "family": "household",
+   "week": 43,
+   "is_promo": 0,
+   "basket_size": 21.87,
+   "units_sold": 22.87
+  },
+  {
+   "family": "fresh",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 10.71,
+   "units_sold": 52.23
+  },
+  {
+   "family": "fresh",
+   "week": 46,
+   "is_promo": 0,
+   "basket_size": 19.35,
+   "units_sold": 51.14
+  },
+  {
+   "family": "fresh",
+   "week": 27,
+   "is_promo": 1,
+   "basket_size": 39.22,
+   "units_sold": 61.68
+  },
+  {
+   "family": "dry",
+   "week": 41,
+   "is_promo": 0,
+   "basket_size": 27.27,
+   "units_sold": 29.73
+  },
+  {
+   "family": "dry",
+   "week": 25,
+   "is_promo": 1,
+   "basket_size": 30.32,
+   "units_sold": 40.99
+  },
+  {
+   "family": "fresh",
+   "week": 26,
+   "is_promo": 0,
+   "basket_size": 30.39,
+   "units_sold": 50.85
+  },
+  {
+   "family": "household",
+   "week": 36,
+   "is_promo": 0,
+   "basket_size": 20.97,
+   "units_sold": 22.07
+  },
+  {
+   "family": "dry",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 24.65,
+   "units_sold": 31.8
+  },
+  {
+   "family": "household",
+   "week": 20,
+   "is_promo": 0,
+   "basket_size": 23.74,
+   "units_sold": 20.95
+  },
+  {
+   "family": "fresh",
+   "week": 9,
+   "is_promo": 0,
+   "basket_size": 25.29,
+   "units_sold": 49.17
+  },
+  {
+   "family": "fresh",
+   "week": 25,
+   "is_promo": 0,
+   "basket_size": 12.9,
+   "units_sold": 47.61
+  },
+  {
+   "family": "dry",
+   "week": 25,
+   "is_promo": 0,
+   "basket_size": 20.09,
+   "units_sold": 30.66
+  },
+  {
+   "family": "dry",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 23.52,
+   "units_sold": 27.94
+  },
+  {
+   "family": "household",
+   "week": 10,
+   "is_promo": 1,
+   "basket_size": 16.97,
+   "units_sold": 32.48
+  },
+  {
+   "family": "fresh",
+   "week": 50,
+   "is_promo": 1,
+   "basket_size": 33.28,
+   "units_sold": 58.95
+  },
+  {
+   "family": "dry",
+   "week": 47,
+   "is_promo": 0,
+   "basket_size": 38.21,
+   "units_sold": 30.23
+  },
+  {
+   "family": "household",
+   "week": 30,
+   "is_promo": 1,
+   "basket_size": 12.75,
+   "units_sold": 32.09
+  },
+  {
+   "family": "dry",
+   "week": 5,
+   "is_promo": 0,
+   "basket_size": 33.44,
+   "units_sold": 28.35
+  },
+  {
+   "family": "fresh",
+   "week": 6,
+   "is_promo": 1,
+   "basket_size": 12.57,
+   "units_sold": 62.27
+  },
+  {
+   "family": "household",
+   "week": 38,
+   "is_promo": 0,
+   "basket_size": 27.4,
+   "units_sold": 18.79
+  },
+  {
+   "family": "household",
+   "week": 40,
+   "is_promo": 0,
+   "basket_size": 17.52,
+   "units_sold": 20.82
+  },
+  {
+   "family": "fresh",
+   "week": 48,
+   "is_promo": 1,
+   "basket_size": 36.77,
+   "units_sold": 57.61
+  },
+  {
+   "family": "fresh",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 10.74,
+   "units_sold": 51.86
+  },
+  {
+   "family": "fresh",
+   "week": 44,
+   "is_promo": 1,
+   "basket_size": 17.49,
+   "units_sold": 59.15
+  },
+  {
+   "family": "household",
+   "week": 49,
+   "is_promo": 0,
+   "basket_size": 24.64,
+   "units_sold": 21.31
+  },
+  {
+   "family": "household",
+   "week": 7,
+   "is_promo": 0,
+   "basket_size": 30.25,
+   "units_sold": 22.64
+  },
+  {
+   "family": "dry",
+   "week": 48,
+   "is_promo": 1,
+   "basket_size": 34.73,
+   "units_sold": 38.85
+  },
+  {
+   "family": "household",
+   "week": 47,
+   "is_promo": 0,
+   "basket_size": 30.23,
+   "units_sold": 22.16
+  },
+  {
+   "family": "fresh",
+   "week": 49,
+   "is_promo": 0,
+   "basket_size": 38.07,
+   "units_sold": 49.74
+  },
+  {
+   "family": "household",
+   "week": 17,
+   "is_promo": 0,
+   "basket_size": 11.57,
+   "units_sold": 17.09
+  },
+  {
+   "family": "fresh",
+   "week": 44,
+   "is_promo": 1,
+   "basket_size": 29.44,
+   "units_sold": 58.6
+  },
+  {
+   "family": "dry",
+   "week": 25,
+   "is_promo": 0,
+   "basket_size": 20.08,
+   "units_sold": 29.91
+  },
+  {
+   "family": "fresh",
+   "week": 11,
+   "is_promo": 0,
+   "basket_size": 21.11,
+   "units_sold": 52.0
+  },
+  {
+   "family": "household",
+   "week": 48,
+   "is_promo": 1,
+   "basket_size": 36.38,
+   "units_sold": 30.6
+  },
+  {
+   "family": "dry",
+   "week": 31,
+   "is_promo": 1,
+   "basket_size": 28.34,
+   "units_sold": 37.28
+  },
+  {
+   "family": "dry",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 17.57,
+   "units_sold": 28.67
+  },
+  {
+   "family": "fresh",
+   "week": 30,
+   "is_promo": 0,
+   "basket_size": 18.56,
+   "units_sold": 51.7
+  },
+  {
+   "family": "dry",
+   "week": 11,
+   "is_promo": 1,
+   "basket_size": 17.2,
+   "units_sold": 40.96
+  },
+  {
+   "family": "dry",
+   "week": 31,
+   "is_promo": 1,
+   "basket_size": 23.21,
+   "units_sold": 38.71
+  },
+  {
+   "family": "fresh",
+   "week": 49,
+   "is_promo": 0,
+   "basket_size": 35.46,
+   "units_sold": 52.81
+  },
+  {
+   "family": "dry",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 34.2,
+   "units_sold": 31.04
+  },
+  {
+   "family": "household",
+   "week": 38,
+   "is_promo": 1,
+   "basket_size": 18.97,
+   "units_sold": 32.67
+  },
+  {
+   "family": "fresh",
+   "week": 4,
+   "is_promo": 0,
+   "basket_size": 12.77,
+   "units_sold": 52.45
+  },
+  {
+   "family": "dry",
+   "week": 20,
+   "is_promo": 0,
+   "basket_size": 22.18,
+   "units_sold": 30.69
+  },
+  {
+   "family": "household",
+   "week": 24,
+   "is_promo": 1,
+   "basket_size": 25.93,
+   "units_sold": 31.72
+  },
+  {
+   "family": "fresh",
+   "week": 29,
+   "is_promo": 1,
+   "basket_size": 34.24,
+   "units_sold": 62.54
+  },
+  {
+   "family": "dry",
+   "week": 31,
+   "is_promo": 1,
+   "basket_size": 13.42,
+   "units_sold": 37.31
+  },
+  {
+   "family": "dry",
+   "week": 31,
+   "is_promo": 0,
+   "basket_size": 23.95,
+   "units_sold": 30.23
+  },
+  {
+   "family": "dry",
+   "week": 30,
+   "is_promo": 1,
+   "basket_size": 30.98,
+   "units_sold": 42.69
+  },
+  {
+   "family": "fresh",
+   "week": 34,
+   "is_promo": 0,
+   "basket_size": 17.54,
+   "units_sold": 52.98
+  },
+  {
+   "family": "household",
+   "week": 32,
+   "is_promo": 1,
+   "basket_size": 37.98,
+   "units_sold": 31.99
+  },
+  {
+   "family": "dry",
+   "week": 37,
+   "is_promo": 1,
+   "basket_size": 28.88,
+   "units_sold": 39.95
+  },
+  {
+   "family": "household",
+   "week": 49,
+   "is_promo": 1,
+   "basket_size": 24.95,
+   "units_sold": 29.17
+  },
+  {
+   "family": "fresh",
+   "week": 33,
+   "is_promo": 1,
+   "basket_size": 37.58,
+   "units_sold": 60.51
+  },
+  {
+   "family": "dry",
+   "week": 45,
+   "is_promo": 1,
+   "basket_size": 17.3,
+   "units_sold": 38.33
+  },
+  {
+   "family": "fresh",
+   "week": 17,
+   "is_promo": 0,
+   "basket_size": 39.16,
+   "units_sold": 52.26
+  },
+  {
+   "family": "fresh",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 29.72,
+   "units_sold": 50.72
+  },
+  {
+   "family": "dry",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 18.64,
+   "units_sold": 28.75
+  },
+  {
+   "family": "fresh",
+   "week": 47,
+   "is_promo": 0,
+   "basket_size": 11.63,
+   "units_sold": 49.8
+  },
+  {
+   "family": "household",
+   "week": 18,
+   "is_promo": 0,
+   "basket_size": 34.62,
+   "units_sold": 21.73
+  },
+  {
+   "family": "fresh",
+   "week": 51,
+   "is_promo": 0,
+   "basket_size": 24.19,
+   "units_sold": 49.84
+  },
+  {
+   "family": "fresh",
+   "week": 15,
+   "is_promo": 0,
+   "basket_size": 10.22,
+   "units_sold": 48.38
+  },
+  {
+   "family": "fresh",
+   "week": 47,
+   "is_promo": 0,
+   "basket_size": 38.07,
+   "units_sold": 50.24
+  },
+  {
+   "family": "fresh",
+   "week": 32,
+   "is_promo": 0,
+   "basket_size": 10.58,
+   "units_sold": 50.59
+  },
+  {
+   "family": "household",
+   "week": 25,
+   "is_promo": 1,
+   "basket_size": 28.59,
+   "units_sold": 27.47
+  },
+  {
+   "family": "fresh",
+   "week": 17,
+   "is_promo": 1,
+   "basket_size": 25.16,
+   "units_sold": 60.81
+  },
+  {
+   "family": "dry",
+   "week": 5,
+   "is_promo": 0,
+   "basket_size": 30.62,
+   "units_sold": 32.16
+  },
+  {
+   "family": "dry",
+   "week": 35,
+   "is_promo": 1,
+   "basket_size": 23.98,
+   "units_sold": 39.45
+  },
+  {
+   "family": "household",
+   "week": 38,
+   "is_promo": 1,
+   "basket_size": 26.45,
+   "units_sold": 30.75
+  },
+  {
+   "family": "household",
+   "week": 36,
+   "is_promo": 0,
+   "basket_size": 14.34,
+   "units_sold": 18.46
+  },
+  {
+   "family": "dry",
+   "week": 21,
+   "is_promo": 0,
+   "basket_size": 35.55,
+   "units_sold": 30.55
+  },
+  {
+   "family": "fresh",
+   "week": 43,
+   "is_promo": 0,
+   "basket_size": 22.93,
+   "units_sold": 47.57
+  },
+  {
+   "family": "household",
+   "week": 45,
+   "is_promo": 0,
+   "basket_size": 24.54,
+   "units_sold": 19.63
+  },
+  {
+   "family": "household",
+   "week": 27,
+   "is_promo": 0,
+   "basket_size": 20.0,
+   "units_sold": 19.82
+  },
+  {
+   "family": "household",
+   "week": 31,
+   "is_promo": 0,
+   "basket_size": 33.45,
+   "units_sold": 17.93
+  }
+ ]
+}

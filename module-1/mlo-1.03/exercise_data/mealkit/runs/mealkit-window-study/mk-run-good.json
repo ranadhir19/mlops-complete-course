@@ -1,0 +1,30 @@
+{
+  "artefact_hash": "16b3cd35976f3a220d587e232ba0f23492f708edbce46c230ac9164770d453ef",
+  "artefact_path": "exercise_data/mealkit/artefacts/mk-run-good.json",
+  "code_version": "mk-commit-77aa",
+  "data_content_hash": "95d2013ef8984ed98450f0341e9a8561f86fdad40bc7193ea4cae20ac72eea7f",
+  "data_snapshot_id": "mealkit-sales-2026-w10",
+  "environment": {
+    "dependencies": {
+      "stdlib": "only"
+    },
+    "platform": "Linux",
+    "python": "3.12.3"
+  },
+  "error": null,
+  "experiment": "mealkit-window-study",
+  "feature_version": "mk-feat-1.4",
+  "metrics": {
+    "holdout_size": 3,
+    "mae": 0.333333,
+    "score": 0.75
+  },
+  "params": {
+    "smoothing": 0.0,
+    "window": 3
+  },
+  "pipeline_version": "mk-pipe-2.1",
+  "run_id": "mk-run-good",
+  "seed": 42,
+  "status": "completed"
+}

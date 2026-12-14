@@ -1,0 +1,10 @@
+{
+  "kind": "per_family_mean",
+  "family_means": {
+    "fresh": 50.0,
+    "dry": 30.0,
+    "household": 20.0
+  },
+  "promo_effect": 10.0,
+  "seed": 0
+}
