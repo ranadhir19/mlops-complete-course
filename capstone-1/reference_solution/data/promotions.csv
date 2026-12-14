@@ -1,0 +1,4 @@
+store,family,week,uplift,revision,available_week
+S1,fresh,8,5,1,7
+S1,fresh,8,45,2,9
+S2,pantry,8,4,1,7
