@@ -1,0 +1,70 @@
+{
+  "config": {
+    "candidate": {
+      "model_name": "retailer-demand",
+      "model_version": "1.1.0"
+    },
+    "champion": {
+      "model_name": "retailer-demand",
+      "model_version": "1.0.0"
+    },
+    "note": "Shares and thresholds are design settings stated before traffic moves, defended in the lesson from the product's needs; they are not measured results.",
+    "rollback_trigger": {
+      "ceiling": 0.1,
+      "metric": "candidate error rate",
+      "window_requests": 20,
+      "withdrawal_act": "candidate share rewritten to 0 percent; all traffic returns to the champion; a firing record is appended naming the threshold, the observed value, the window and the version withdrawn"
+    },
+    "staircase_shares_percent": [
+      5,
+      25,
+      50,
+      100
+    ],
+    "starting_candidate_share_percent": 5
+  },
+  "phases": [
+    {
+      "phase": "healthy",
+      "answered_by": {
+        "1.1.0": 10,
+        "1.0.0": 190
+      },
+      "errors": 0,
+      "trigger_fired": false
+    },
+    {
+      "phase": "breach",
+      "answered_by": {
+        "1.1.0": 4,
+        "1.0.0": 990
+      },
+      "errors": 6,
+      "firing_record": {
+        "event": "rollback_trigger_fired",
+        "metric": "candidate error rate",
+        "threshold_ceiling": 0.1,
+        "observed_value": 0.3,
+        "window_requests": 20,
+        "version_withdrawn": "1.1.0",
+        "act": "candidate share rewritten to 0 percent"
+      }
+    },
+    {
+      "phase": "after_rollback",
+      "answered_by": {
+        "1.0.0": 100
+      },
+      "errors": 0
+    }
+  ],
+  "firing_record": {
+    "event": "rollback_trigger_fired",
+    "metric": "candidate error rate",
+    "threshold_ceiling": 0.1,
+    "observed_value": 0.3,
+    "window_requests": 20,
+    "version_withdrawn": "1.1.0",
+    "act": "candidate share rewritten to 0 percent"
+  }
+}

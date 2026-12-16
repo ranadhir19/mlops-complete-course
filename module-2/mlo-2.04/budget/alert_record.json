@@ -1,0 +1,13 @@
+{
+  "month_total_usd": 309.9,
+  "alerts": [
+    {
+      "event": "budget_alert",
+      "line": "80 percent of the monthly budget",
+      "threshold_usd": 280.0,
+      "observed_usd": 309.9,
+      "budget_usd": 350.0,
+      "owner": "course operations lead (fictional role)"
+    }
+  ]
+}

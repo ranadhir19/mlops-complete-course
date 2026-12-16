@@ -1,0 +1,92 @@
+{
+  "plan": {
+    "note": "Step levels are design settings stated before the run. The Azure form runs the same steps against the managed endpoint with the platform's load tooling; the local form (loadtest/local/run_loadtest.py) runs them against the same service on one machine. The genuine difference is platform capacity, and it is named in the knee record.",
+    "request_mix": {
+      "fresh_share": 0.5,
+      "note": "requests alternate between the fresh-food and pantry evaluation records, so the fresh-food slice is half of every step",
+      "pantry_share": 0.5
+    },
+    "requests_per_step": 60,
+    "steps_concurrency": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "steps": [
+    {
+      "concurrency": 1,
+      "completed": 60,
+      "errors": 0,
+      "mean_ms": 9.402,
+      "p50_ms": 2.959,
+      "p95_ms": 62.815,
+      "max_ms": 78.138,
+      "throughput_rps": 105.35
+    },
+    {
+      "concurrency": 2,
+      "completed": 60,
+      "errors": 0,
+      "mean_ms": 19.288,
+      "p50_ms": 7.836,
+      "p95_ms": 69.998,
+      "max_ms": 86.738,
+      "throughput_rps": 102.39
+    },
+    {
+      "concurrency": 4,
+      "completed": 60,
+      "errors": 0,
+      "mean_ms": 32.698,
+      "p50_ms": 11.957,
+      "p95_ms": 79.834,
+      "max_ms": 82.109,
+      "throughput_rps": 117.88
+    },
+    {
+      "concurrency": 8,
+      "completed": 60,
+      "errors": 0,
+      "mean_ms": 82.012,
+      "p50_ms": 75.177,
+      "p95_ms": 90.845,
+      "max_ms": 1096.318,
+      "throughput_rps": 46.81
+    },
+    {
+      "concurrency": 16,
+      "completed": 60,
+      "errors": 1,
+      "mean_ms": 235.087,
+      "p50_ms": 88.578,
+      "p95_ms": 1098.945,
+      "max_ms": 1114.91,
+      "throughput_rps": 46.06
+    },
+    {
+      "concurrency": 32,
+      "completed": 60,
+      "errors": 0,
+      "mean_ms": 463.621,
+      "p50_ms": 129.293,
+      "p95_ms": 1105.222,
+      "max_ms": 1123.807,
+      "throughput_rps": 37.39
+    }
+  ],
+  "knee": {
+    "concurrency": 16,
+    "completed": 60,
+    "errors": 1,
+    "mean_ms": 235.087,
+    "p50_ms": 88.578,
+    "p95_ms": 1098.945,
+    "max_ms": 1114.91,
+    "throughput_rps": 46.06
+  },
+  "machine": "local teaching host (this run)"
+}

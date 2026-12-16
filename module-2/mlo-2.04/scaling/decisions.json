@@ -1,0 +1,19 @@
+{
+  "knee_throughput_rps": 46.06,
+  "events": [
+    {
+      "minute": 15,
+      "event": "add_replica",
+      "replicas": 2,
+      "observed_share_of_knee": 0.85,
+      "line": 0.7
+    },
+    {
+      "minute": 37,
+      "event": "remove_replica",
+      "replicas": 1,
+      "observed_share_of_knee": 0.1,
+      "line": 0.3
+    }
+  ]
+}
