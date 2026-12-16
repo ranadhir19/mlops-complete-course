@@ -1,0 +1,1 @@
+{"candidate":"1.1.0","candidate_share_percent":5,"champion":"1.0.0","rollback_trigger":{"armed":false,"ceiling":0.1,"metric":"candidate error rate","window_requests":20}}

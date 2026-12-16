@@ -1,0 +1,13 @@
+{
+  "incident": "candidate 1.1.0 breached its error ceiling during canary",
+  "event": "rollback_trigger_fired",
+  "metric": "candidate error rate",
+  "threshold_ceiling": 0.1,
+  "observed_value": 0.6,
+  "window_requests": 20,
+  "version_withdrawn": "1.1.0",
+  "act": "candidate share rewritten to 0 percent",
+  "after_rollback": {
+    "1.0.0": 100
+  }
+}
