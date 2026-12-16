@@ -1,0 +1,58 @@
+{
+  "drift": {
+    "reference_mean": 32.0,
+    "current_mean": 40.4,
+    "tvd": 0.15,
+    "psi": 0.115
+  },
+  "quality_faulty_batch": {
+    "batch": "faulty_batch.csv",
+    "rows": 4,
+    "faults": [
+      "duplicate row_id r1",
+      "row r2: units 9999 outside [0, 500]",
+      "row r3: stale timestamp hour 88 (feed must be at hour 100 or later)"
+    ],
+    "decision": "QUARANTINE",
+    "owner": "data owner"
+  },
+  "dashboard": {
+    "label_panel": {
+      "labels_arrived": true,
+      "label_delay_hours": 48,
+      "overall_mae": 2.75,
+      "fresh_food_mae": 3.5,
+      "baselines": {
+        "overall_mae": 2.75,
+        "fresh_food_mae": 3.5
+      },
+      "note": "real error from arrived labels"
+    },
+    "proxy_panel": {
+      "kind": "proxy",
+      "tvd": 0.15,
+      "psi": 0.115,
+      "quality_status": "quarantined batch held"
+    },
+    "alert_panel": [
+      {
+        "signal": "tvd",
+        "value": 0.15,
+        "threshold": 0.1,
+        "severity": "ticket",
+        "slice": "overall",
+        "owner": "model owner",
+        "first_action": "open a drift investigation and check the fresh-food slice first"
+      },
+      {
+        "signal": "psi",
+        "value": 0.115,
+        "threshold": 0.1,
+        "severity": "ticket",
+        "slice": "overall",
+        "owner": "model owner",
+        "first_action": "open a drift investigation and compare window means"
+      }
+    ]
+  }
+}

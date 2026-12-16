@@ -1,0 +1,77 @@
+{
+  "alerts": [
+    {
+      "day": 10,
+      "signal": "drift",
+      "severity": "ticket",
+      "tvd": 0.15,
+      "psi": 0.115,
+      "owner": "model owner",
+      "first_action": "open a drift investigation; check the fresh-food slice first"
+    },
+    {
+      "day": 18,
+      "signal": "feed freshness",
+      "severity": "page",
+      "feed_gap_hours": 4.5,
+      "owner": "data owner",
+      "first_action": "serve the last good window, declare safe mode, repair the feed"
+    }
+  ],
+  "drift": {
+    "detected_day": 10,
+    "tvd": 0.15,
+    "psi": 0.115
+  },
+  "outage": {
+    "day": 18,
+    "hours": 4.5,
+    "requests_on_stopped_feed": 5400,
+    "pct_of_month_hours": 0.625
+  },
+  "volume": {
+    "baseline_requests": 1800000,
+    "total_requests": 2220000,
+    "spike_added_requests": 420000
+  },
+  "cost_illustrative": {
+    "baseline_month": 309.9,
+    "spike_added": 60.64,
+    "month_total": 370.54
+  },
+  "retraining": {
+    "trigger": {
+      "day": 14,
+      "overall_mae": 3.42,
+      "overall_line": 3.16,
+      "fresh_food_mae": 4.31,
+      "fresh_food_line": 4.03,
+      "door": "performance"
+    },
+    "training_run": {
+      "rows": 12,
+      "challenger_category_means": {
+        "fresh-food": 61.0,
+        "pantry": 31.0,
+        "household": 21.0
+      },
+      "executed": true
+    },
+    "comparison": {
+      "champion_overall_mae": 5.2857,
+      "challenger_overall_mae": 1.1429,
+      "improvement_pct": 78.38,
+      "window": "the stated evaluation window"
+    },
+    "decision": "PROMOTE"
+  },
+  "audit_pack": {
+    "present": 18,
+    "required": 20,
+    "pct_present": 90.0,
+    "missing": [
+      "label_delay_report",
+      "post_change_review"
+    ]
+  }
+}

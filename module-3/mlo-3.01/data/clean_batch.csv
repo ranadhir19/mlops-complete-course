@@ -1,0 +1,5 @@
+row_id,timestamp_hour,category,units
+r1,101,fresh-food,42
+r2,101,pantry,17
+r3,102,household,8
+r4,102,fresh-food,63

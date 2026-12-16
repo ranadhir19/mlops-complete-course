@@ -1,0 +1,60 @@
+{
+  "gate_decision": {
+    "gate": "promotion_gate",
+    "change": "chg-1.1.0",
+    "decision": "PASS",
+    "refusals": [],
+    "eligible_approvals": [
+      "approver-a",
+      "approver-b"
+    ]
+  },
+  "audit_pack": {
+    "groups": {
+      "promotion": {
+        "promotion_request": "present",
+        "evaluation_record": "present",
+        "slice_report": "present",
+        "approval_record": "present",
+        "promotion_decision": "present",
+        "lineage_record": "present"
+      },
+      "deployment": {
+        "deployment_record": "present",
+        "traffic_share_record": "present",
+        "rollback_record": "present",
+        "canary_report": "MISSING",
+        "deployment_decision": "present"
+      },
+      "monitoring": {
+        "quality_log": "present",
+        "drift_report": "present",
+        "alert_log": "present",
+        "label_delay_report": "MISSING",
+        "decay_dashboard_record": "present"
+      },
+      "change": {
+        "change_request": "present",
+        "change_approval": "present",
+        "post_change_review": "MISSING",
+        "incident_link_record": "present"
+      }
+    },
+    "present": 17,
+    "required": 20,
+    "pct_present": 85.0,
+    "missing": [
+      "canary_report",
+      "label_delay_report",
+      "post_change_review"
+    ]
+  },
+  "lineage_trace": {
+    "sample": 40,
+    "traceable": 37,
+    "pct": 92.5,
+    "breaks_by_link": {
+      "data_snapshot": 3
+    }
+  }
+}

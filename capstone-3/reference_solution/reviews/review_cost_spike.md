@@ -1,0 +1,3 @@
+# Post-Incident Review — Cost Spike (Capstone 3)
+
+Signal: volume doubled for the final seven days — 420000 requests above the 1800000 baseline, for 2220000 in the month. Detection: the volume was in the plan's stated figures from day 24; the budget alert is the detection path. Decision: serve the volume; the illustrative cost rose by $60.64 to $370.54 (illustrative figures, labelled as such). Recovery: none needed — the system scaled inside its MLO 2.04 rules. Gap exposed: the cost record is monthly, so a spike is visible in full only after it has been paid for; a daily cost panel is the closing change.

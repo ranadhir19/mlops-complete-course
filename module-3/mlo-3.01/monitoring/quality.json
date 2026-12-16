@@ -1,0 +1,1 @@
+{"categories":["fresh-food","pantry","household"],"checks":["completeness","duplicates","ranges","freshness","unseen categories"],"failure_action":"quarantine the batch","feed":"retailer sales feed (fictional)","freshest_allowed_hour":100,"min_rows":3,"note":"Thresholds are design settings for the fictional reference system.","owner":"data owner","units_max":500,"units_min":0}

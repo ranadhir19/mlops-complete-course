@@ -1,0 +1,77 @@
+{
+  "triggers": {
+    "doors": {
+      "scheduled": {
+        "figure": 18400,
+        "line": 5000,
+        "open": true,
+        "evidence": "monitoring record new_labelled_rows",
+        "owner": "model owner",
+        "allowed_action": "open a retraining run"
+      },
+      "performance": {
+        "figure": {
+          "overall_mae": 3.42,
+          "fresh_food_mae": 4.31
+        },
+        "line": {
+          "overall": 3.16,
+          "fresh_food": 4.03
+        },
+        "open": true,
+        "evidence": "arrived labels on clean data (MLO 3.01 record)",
+        "owner": "model owner",
+        "allowed_action": "open a retraining run"
+      },
+      "data": {
+        "figure": {
+          "tvd": 0.21,
+          "psi": 0.18
+        },
+        "line": {
+          "tvd": 0.2,
+          "psi": 0.25
+        },
+        "open": true,
+        "evidence": "drift on quality-passed windows (MLO 3.01 record)",
+        "owner": "data owner",
+        "allowed_action": "open a retraining investigation"
+      }
+    },
+    "any_open": true
+  },
+  "label_audit": {
+    "labelled_rows": 9,
+    "represented_ranges": [
+      "high (score 70+)",
+      "low (score below 40)",
+      "mid (score 40-69)"
+    ],
+    "missing_ranges": [],
+    "exploration_share": 0.444,
+    "failures": [],
+    "decision": "PASS"
+  },
+  "challenger_category_means": {
+    "fresh-food": 61.0,
+    "pantry": 31.0,
+    "household": 21.0
+  },
+  "promotion": {
+    "champion_overall_mae": 15.5714,
+    "challenger_overall_mae": 1.1429,
+    "overall_improvement_pct": 92.66,
+    "champion_fresh_mae": 29.0,
+    "challenger_fresh_mae": 1.3333,
+    "fresh_improvement_pct": 95.4,
+    "decision": "PROMOTE",
+    "reasons": []
+  },
+  "lineage": {
+    "model": "retailer-demand",
+    "champion_version": "1.0.0",
+    "champion_artefact_hash": "7a5e8e68a1d04386",
+    "training_data": "data/train.csv",
+    "evaluation_window": "data/eval_set.json"
+  }
+}

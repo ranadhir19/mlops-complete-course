@@ -1,0 +1,1 @@
+{"bins":["0-19","20-39","40-59","60-79","80-99"],"current_shares":[0.28,0.27,0.2,0.15,0.1],"midpoints":[10,30,50,70,90],"note":"Reference window is frozen at the MLO 3.01 Whiteboard worked example; shares are the Whiteboard's stated shares.","reference_shares":[0.4,0.3,0.15,0.1,0.05],"slices":["overall","fresh-food"],"watched_feature":"demand_units"}

@@ -1,0 +1,3 @@
+# Post-Incident Review — Data Outage (Capstone 3)
+
+Signal: the feed stopped on day 18 for 4.5 hours while requests kept arriving. Detection: the freshness alert paged inside the first hour against the stated 1-hour line. Decision: serve the last good window in declared safe mode; no retraining was considered — a stopped feed is a data incident, not a model incident. Recovery: 5400 requests were served on the stopped feed (0.625 percent of the month's 720 hours). Gap exposed: the serving record does not distinguish safe-mode answers from model answers after the fact — the audit pack's missing label_delay_report is part of the same hole.

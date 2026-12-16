@@ -1,0 +1,52 @@
+{
+  "beats": {
+    "injection": {
+      "minute": 0,
+      "time": "09:12"
+    },
+    "alert": {
+      "minute": 35,
+      "time": "09:47"
+    },
+    "decision": {
+      "minute": 53,
+      "time": "10:05"
+    },
+    "rollback": {
+      "minute": 71,
+      "time": "10:23"
+    },
+    "safe_mode_check": {
+      "minute": 71,
+      "time": "10:23"
+    }
+  },
+  "detection_lag_minutes": 35,
+  "exposure_minutes": 71,
+  "exposed_requests": 1420,
+  "exposed_fresh_food_requests": 355,
+  "excess_units_estimate": 2130,
+  "drift_at_detection": {
+    "tvd": 0.22,
+    "psi": 0.248,
+    "mean_before": 32.0,
+    "mean_after": 44.4
+  },
+  "rollback": {
+    "from_version": "1.1.0",
+    "to_version": "1.0.0",
+    "artefact_hash": "7a5e8e68a1d04386",
+    "hash_verified": true,
+    "audit_trail": "decision recorded by the MLO 3.03 gate trail"
+  },
+  "safe_mode_check": {
+    "forecast": 32.0,
+    "status": "SAFE_MODE",
+    "model_version": "seasonal-baseline"
+  },
+  "budgets": {
+    "detection_minutes": 45,
+    "exposure_requests": 1600
+  },
+  "budget_verdict": "PASS"
+}

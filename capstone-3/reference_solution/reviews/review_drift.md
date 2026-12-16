@@ -1,0 +1,3 @@
+# Post-Incident Review — Drift (Capstone 3)
+
+Signal: demand shares moved from the frozen reference; TVD 0.15, PSI 0.115 computed on the month's own windows. Detection: ticket fired on day 10, the first drift day. Decision: the performance trigger fired on arrived labels (overall 3.42 against the 3.16 line; fresh-food 4.31 against 4.03) and the retraining executed, ending in a recorded PROMOTE decision. Recovery: the challenger decision closed the event. Gap exposed: the label delay meant the trigger could only fire four days after the drift began — the drift alert, not the error, is the early signal, and it must be staffed as one.
