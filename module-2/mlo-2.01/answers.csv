@@ -1,0 +1,5 @@
+store,family,forecast,model_version,run_date
+S1,fresh,157.0,1.0.0,2026-12-16
+S1,pantry,136.5,1.0.0,2026-12-16
+S2,fresh,112.0,1.0.0,2026-12-16
+S2,pantry,100.5,1.0.0,2026-12-16

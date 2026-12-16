@@ -1,0 +1,15 @@
+{
+  "method": "original",
+  "parent": {
+    "model_name": "retailer-demand",
+    "model_version": "1.0.0",
+    "artefact_hash": "7a5e8e68a1d04386"
+  },
+  "parameters": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    1.0
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "model_name": "retailer-demand",
+  "model_version": "1.0.0",
+  "feature_schema_version": "demand-input-1.0",
+  "serving_code_version": "mlo-2.01-serving-1.0",
+  "artefact_hash": "7a5e8e68a1d04386",
+  "source": "registry record for retailer-demand 1.0.0 (MLO 1.03 pattern); artefact recomputed and hash-verified at build time"
+}

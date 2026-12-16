@@ -1,0 +1,47 @@
+{
+  "model_name": "retailer-demand",
+  "model_version": "1.0.0",
+  "artefact_hash": "7a5e8e68a1d04386",
+  "feature_schema": {
+    "fields": [
+      {
+        "name": "store",
+        "required": true,
+        "type": "string",
+        "values": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "name": "family",
+        "required": true,
+        "type": "string",
+        "values": [
+          "fresh",
+          "pantry"
+        ]
+      },
+      {
+        "name": "recent_units",
+        "required": true,
+        "type": "array of 4 numbers"
+      },
+      {
+        "name": "promotion_uplift",
+        "required": true,
+        "type": "number"
+      }
+    ]
+  },
+  "parameters": {
+    "lag_weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "uplift_coefficient": 1.0
+  },
+  "parameters_note": "forecast = sum(lag_weights * recent_units) + uplift_coefficient * promotion_uplift; with these parameters this is the registered four-week mean plus point-in-time uplift."
+}

@@ -1,0 +1,19 @@
+{
+  "method": "magnitude-pruning",
+  "parent": {
+    "model_name": "retailer-demand",
+    "model_version": "1.0.0",
+    "artefact_hash": "7a5e8e68a1d04386"
+  },
+  "threshold": 0.3,
+  "removed_count": 4,
+  "sparse": {
+    "positions": [
+      4
+    ],
+    "values": [
+      1.0
+    ]
+  },
+  "parameter_count": 5
+}

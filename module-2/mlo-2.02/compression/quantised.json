@@ -1,0 +1,22 @@
+{
+  "method": "int8-quantisation",
+  "parent": {
+    "model_name": "retailer-demand",
+    "model_version": "1.0.0",
+    "artefact_hash": "7a5e8e68a1d04386"
+  },
+  "range": [
+    0.25,
+    1.0
+  ],
+  "scale": 0.0029411764705882353,
+  "zero_point": -85,
+  "levels": [
+    0,
+    0,
+    0,
+    0,
+    255
+  ],
+  "clipped_count": 0
+}

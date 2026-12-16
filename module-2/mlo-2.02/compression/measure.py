@@ -1,0 +1,163 @@
+"""Measurement run for MLO 2.02: original vs quantised vs pruned.
+
+Scores all three versions over the course's own evaluation set with
+the same scoring code, measures artefact size as files on disk and
+latency as measured in this run on this machine (labelled as such),
+and writes the worth-it report (REPORT.md) whose decision rule can
+conclude either way from the measured numbers:
+
+  a compressed version is adopted only if it saves at least 20% of
+  the artefact size AND its measured overall MAE rises by no more
+  than 0.25 AND its measured fresh-food slice MAE rises by no more
+  than 0.25. Otherwise the original bundle stays in service.
+"""
+import json
+import struct
+import sys
+import time
+from pathlib import Path
+
+TOPIC = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(TOPIC))
+
+from compression import prune, quantise  # noqa: E402
+from compression.model import ORIGINAL_PARAMETERS, evaluate, predict  # noqa: E402
+
+SIZE_SAVING_MIN = 0.20
+MAE_RISE_MAX = 0.25
+
+
+def write_original():
+    artefact = {"method": "original", "parent": {
+        "model_name": "retailer-demand", "model_version": "1.0.0",
+        "artefact_hash": "7a5e8e68a1d04386"},
+        "parameters": ORIGINAL_PARAMETERS}
+    path = TOPIC / "compression" / "original.json"
+    path.write_text(json.dumps(artefact, indent=2) + "\n")
+    return path
+
+
+def payload_sizes(q_art, p_art):
+    """Artefact size means the stored parameter payload, in the form
+    each method actually stores it: the original as float64 values,
+    the quantised version as one byte per level plus its scale and
+    range end, the pruned version as one position byte plus one
+    float64 per surviving value. The JSON manifests beside them are
+    metadata, written identically in spirit for all three, and are
+    not counted — counting them would measure the manifest format,
+    not the compression."""
+    original = struct.pack("<5d", *ORIGINAL_PARAMETERS)
+    quantised = struct.pack("<5B", *q_art["levels"]) + struct.pack(
+        "<2d", q_art["range"][0], q_art["scale"])
+    pruned = b"".join(
+        struct.pack("<Bd", pos, value)
+        for pos, value in zip(p_art["sparse"]["positions"],
+                              p_art["sparse"]["values"]))
+    sizes = {}
+    for name, blob in (("original", original), ("quantised-int8", quantised),
+                       ("pruned-sparse", pruned)):
+        path = TOPIC / "compression" / f"{name}.payload.bin"
+        path.write_bytes(blob)
+        sizes[name] = path.stat().st_size
+    return sizes
+
+
+def latency_ms(parameters, eval_set, repeats=200):
+    records = eval_set["records"]
+    start = time.perf_counter()
+    for _ in range(repeats):
+        for record in records:
+            predict(parameters, record)
+    elapsed = time.perf_counter() - start
+    return elapsed * 1000.0 / (repeats * len(records))
+
+
+def verdict(name, size, base_size, metrics, base):
+    saving = 1.0 - size / base_size
+    if (saving >= SIZE_SAVING_MIN
+            and metrics["mae_overall"] - base["mae_overall"] <= MAE_RISE_MAX
+            and metrics["mae_fresh"] - base["mae_fresh"] <= MAE_RISE_MAX):
+        return (f"ADOPT: size saving {saving:.0%} with overall MAE rise "
+                f"{metrics['mae_overall'] - base['mae_overall']:+.4f} and "
+                f"fresh-slice rise {metrics['mae_fresh'] - base['mae_fresh']:+.4f}, "
+                "inside the stated lines.")
+    return (f"REJECT: size saving {saving:.0%}, overall MAE rise "
+            f"{metrics['mae_overall'] - base['mae_overall']:+.4f}, fresh-slice "
+            f"rise {metrics['mae_fresh'] - base['mae_fresh']:+.4f} — the rule's "
+            "lines (saving at least 20%, rises at most 0.25) are not all met.")
+
+
+def main():
+    eval_set = json.loads((TOPIC / "data" / "eval_set.json").read_text())
+    original_path = write_original()
+    q_art = quantise.quantise_parameters(ORIGINAL_PARAMETERS)
+    q_path = TOPIC / "compression" / "quantised.json"
+    q_path.write_text(json.dumps(q_art, indent=2) + "\n")
+    p_art = prune.prune_parameters(ORIGINAL_PARAMETERS)
+    p_path = TOPIC / "compression" / "pruned.json"
+    p_path.write_text(json.dumps(p_art, indent=2) + "\n")
+
+    sizes = payload_sizes(q_art, p_art)
+    versions = [
+        ("original", ORIGINAL_PARAMETERS),
+        ("quantised-int8", quantise.dequantise_parameters(q_art)),
+        ("pruned-sparse", prune.expand_parameters(p_art)),
+    ]
+    rows = []
+    for name, params in versions:
+        metrics = evaluate(params, eval_set)
+        rows.append({"name": name, "size_bytes": sizes[name],
+                     "latency_ms_per_prediction": round(latency_ms(params, eval_set), 4),
+                     **metrics})
+    base = rows[0]
+    assert base["mae_overall"] == 2.75 and base["mae_fresh"] == 3.5, (
+        f"original does not reproduce the recorded figures: {base}")
+
+    lines = [
+        "# MLO 2.02 worth-it report (generated by compression/measure.py)",
+        "",
+        "Measured on the course's own evaluation set (4 requests, one per",
+        "store and family) with the topic's own scoring code. Latency is",
+        "measured in this run, on this machine, and is labelled as such:",
+        "it describes this teaching run, not any production deployment.",
+        "Artefact size is the stored parameter payload in the form each",
+        "method actually stores it (float64 values; one byte per level",
+        "plus scale and range end; position byte plus float64 per",
+        "surviving value) — the JSON manifests are metadata and are not",
+        "counted, for any of the three versions.",
+        "",
+        "| version | artefact payload bytes | overall MAE | fresh-food slice MAE | latency ms/prediction (this run, this machine) |",
+        "|---|---|---|---|---|",
+    ]
+    for row in rows:
+        lines.append(f"| {row['name']} | {row['size_bytes']} | "
+                     f"{row['mae_overall']} | {row['mae_fresh']} | "
+                     f"{row['latency_ms_per_prediction']} |")
+    lines += ["", "## Decision rule and verdicts", "",
+              "A compressed version is adopted only if it saves at least "
+              "20% of the artefact size AND its measured overall MAE rises "
+              "by no more than 0.25 AND its measured fresh-food slice MAE "
+              "rises by no more than 0.25. Otherwise the original bundle "
+              "stays in service.", ""]
+    for row in rows[1:]:
+        lines.append(f"- **{row['name']}**: "
+                     + verdict(row["name"], row["size_bytes"],
+                               base["size_bytes"], row, base))
+    lines += ["",
+              "Distillation was taught and compared in this topic and "
+              "deliberately not built: the reference model is already "
+              "small, so a retraining budget would buy a saving the "
+              "model's size barely offers.",
+              ""]
+    report = TOPIC / "compression" / "REPORT.md"
+    report.write_text("\n".join(lines))
+    for row in rows:
+        print(f"{row['name']}: {row['size_bytes']} bytes, overall MAE "
+              f"{row['mae_overall']}, fresh MAE {row['mae_fresh']}, "
+              f"{row['latency_ms_per_prediction']} ms/prediction (this run)")
+    print(f"report written: {report}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
