@@ -198,7 +198,7 @@ def incident_reviews(result):
             f"{r['volume']['baseline_requests']} baseline, for "
             f"{r['volume']['total_requests']} in the month. Detection: "
             f"the volume was in the plan's stated figures from day 24; "
-            f"the budget alert is the detection path. Decision: serve "
+            f"the cost dashboard attributing the rise to volume rather than a fault is the detection path. Decision: serve "
             f"the volume; the illustrative cost rose by "
             f"${r['cost_illustrative']['spike_added']} to "
             f"${r['cost_illustrative']['month_total']} (illustrative "
